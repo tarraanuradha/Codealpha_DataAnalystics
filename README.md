@@ -1,2 +1,2 @@
 # Codealpha_DataAnalystics
-Data Analytics internship projects for CodeAlpha-EDA, Data Visualization, and Sentiment Analysis using Python.
+Data Analytics internship projects for CodeAlpha-EDA and Data Visualization using Python.
